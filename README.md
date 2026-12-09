@@ -1,3 +1,8 @@
+
+<img width="800" height="400" alt="ezgif-357e14b80eeb2fec" src="https://github.com/user-attachments/assets/c96a565b-e940-4bbe-b575-92333668c628" />
+
+
+
 # T-Shop
 
 A fashion storefront and merchant dashboard built with React. Shoppers browse men’s and women’s clothing, pick a size and color, and check out. Signed-in users can open a dashboard and manage the product catalog.
